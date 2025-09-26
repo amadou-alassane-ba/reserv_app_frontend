@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56040075756",
+    "project_id": "reserv-app-52c3a",
+    "storage_bucket": "reserv-app-52c3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56040075756:android:18721a1ee3e28af23c10c9",
+        "android_client_info": {
+          "package_name": "com.example.reserv_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqDQpIHy64pTwR9qSM0Jj0x_6shyGgDxA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
